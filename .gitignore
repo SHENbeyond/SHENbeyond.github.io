@@ -1,0 +1,5 @@
+public/
+.hugo_build.lock
+.jekyll-cache/
+_site/
+resources/_gen/

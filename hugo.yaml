@@ -1,0 +1,116 @@
+baseURL: "https://SHENbeyond.github.io/"
+title: "SHENbeyond"
+paginate: 10
+theme: PaperMod
+locale: en-us
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+params:
+  env: production
+  title: SHENbeyond
+  description: "Learning notes on AI, medicine, and beyond."
+  author: SHENbeyond
+  # profileMode or homeInfoParams for the landing page style
+  # Lilian Weng style: simple list with a brief intro at top
+
+  defaultTheme: auto   # auto switches between light/dark based on system
+  disableThemeToggle: false
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  disableSpecial1stPost: false
+  disableScrollToTop: false
+  comments: false
+  hidemeta: false
+  hideSummary: false
+  showtoc: true
+  tocopen: false
+
+  assets:
+    disableHLJS: true  # use custom syntax highlighting
+
+  label:
+    text: "SHENbeyond"
+
+  # Landing page: show a brief intro + post list (like Lil'Log)
+  homeInfoParams:
+    Title: "Hi, I'm SHENbeyond 👋"
+    Content: >
+      Learning notes on AI, medicine, and beyond.
+      
+      Inspired by curiosity, driven by research.
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/SHENbeyond"
+
+  cover:
+    hidden: true
+    hiddenInList: true
+    hiddenInSingle: true
+
+  editPost:
+    URL: "https://github.com/SHENbeyond/SHENbeyond.github.io/tree/main/content"
+    Text: "Suggest Changes"
+    appendFilePath: true
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys: ["title", "permalink", "summary", "content"]
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 20
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 30
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 40
+
+# Read: https://github.com/adityatelange/hugo-PaperMod/wiki/FAQs#using-hugos-syntax-highlighter-chroma
+pygmentsUseClasses: true
+markup:
+  highlight:
+    noClasses: false
+    anchorLineNos: true
+    codeFences: true
+    guessSyntax: true
+    lineNos: true
+    style: monokai
+  goldmark:
+    renderer:
+      unsafe: true  # allow raw HTML in markdown (for math, etc.)
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON  # needed for search
